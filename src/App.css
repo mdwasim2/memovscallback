@@ -1,0 +1,27 @@
+.button-container {
+  margin: 1rem;
+}
+.count-button {
+  padding: 0.5rem 1rem;
+  margin-right: 1rem;
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.increase-button {
+  padding: 0.5rem 1rem;
+  margin-right: 1rem;
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.child_container {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin: 1rem;
+}
